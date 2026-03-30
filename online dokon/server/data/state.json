@@ -1,0 +1,12 @@
+{
+  "botUsername": "WoozyyShopbot",
+  "telegramOffset": 0,
+  "phoneLinks": {},
+  "pendingLinks": {
+    "c906dbe5872d83f2f7d681b4544ccba3": {
+      "phone": "+998901234567",
+      "expiresAt": 1774821670859
+    }
+  },
+  "otpSessions": {}
+}

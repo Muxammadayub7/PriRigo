@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family:
+    Montserrat,
+    'SF Pro Text',
+    'Segoe UI',
+    Arial,
+    sans-serif;
+  --font-display:
+    'SF Pro Display',
+    'SF Pro Text',
+    'Segoe UI',
+    Arial,
+    sans-serif;
+  font-family:
+    Montserrat,
+    'SF Pro Text',
+    'Segoe UI',
+    Arial,
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #111111;
+  background:
+    radial-gradient(circle at top, #ffffff 0%, #f7f7fa 48%, #eef1f6 100%);
+  --app-text: #111111;
+  --app-muted: #6b7280;
+  --app-surface: rgba(255, 255, 255, 0.82);
+  --app-surface-strong: rgba(255, 255, 255, 0.92);
+  --app-card: rgba(255, 255, 255, 0.72);
+  --app-line: rgba(203, 213, 225, 0.75);
+  --app-bg:
+    radial-gradient(circle at top, #ffffff 0%, #f7f7fa 48%, #eef1f6 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--app-bg);
+  color: var(--app-text);
+}
+
+body[data-theme='dark'] {
+  --app-text: #e5eefc;
+  --app-muted: #94a3b8;
+  --app-surface: rgba(15, 23, 42, 0.88);
+  --app-surface-strong: rgba(15, 23, 42, 0.94);
+  --app-card: rgba(15, 23, 42, 0.78);
+  --app-line: rgba(71, 85, 105, 0.45);
+  --app-bg:
+    radial-gradient(circle at top, #0f172a 0%, #0b1120 48%, #020617 100%);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3,
+.brand-button strong,
+.product-card__body h3,
+.hero-swiper__copy h1,
+.catalog-header h2 {
+  font-family: var(--font-display);
+}
+
+#root {
+  min-height: 100vh;
+}
